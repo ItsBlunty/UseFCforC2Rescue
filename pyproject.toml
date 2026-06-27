@@ -1,0 +1,20 @@
+[project]
+name = "c2rescue"
+version = "0.2.0"
+description = "Turn a flight controller into an EFM8 C2 programmer to rescue bricked BLHeli_S / Bluejay ESCs"
+requires-python = ">=3.10"
+dependencies = ["pyserial>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+c2rescue-build-db = "c2rescue.build_db:main"
+c2rescue-flash = "c2rescue.esc.flash_cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["c2rescue/tests"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

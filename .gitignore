@@ -1,0 +1,16 @@
+# build outputs
+build/
+*.o
+*.elf
+*.map
+*.bin
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# cloned firmware dependencies (see firmware/README.md)
+firmware/tinyusb/
+firmware/cmsis_device_f4/
+firmware/CMSIS_5/
